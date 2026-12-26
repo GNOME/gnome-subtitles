@@ -1,0 +1,1586 @@
+# Azerbaijani translation for gnome-subtitles.
+# Copyright (C) 2026 gnome-subtitles's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-subtitles package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-subtitles master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-subtitles/issues/\n"
+"POT-Creation-Date: 2022-10-06 15:24+0000\n"
+"PO-Revision-Date: 2026-12-26 19:39+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.gnome.GnomeSubtitles.appdata.xml.in:7 data/org.gnome.GnomeSubtitles.desktop.in:3
+msgid "Gnome Subtitles"
+msgstr "Gnome Altyazılar"
+
+#: data/org.gnome.GnomeSubtitles.appdata.xml.in:8 data/org.gnome.GnomeSubtitles.desktop.in:5 src/GnomeSubtitles/Dialog/AboutDialog.cs:47
+msgid "Video subtitling for the GNOME desktop"
+msgstr "GNOME iş masası üçün video altyazıları"
+
+#: data/org.gnome.GnomeSubtitles.appdata.xml.in:10
+msgid "Gnome Subtitles is a subtitle editor for the GNOME desktop environment. It allows to create, synchronize, convert and translate subtitles by using a friendly user interface with video preview."
+msgstr "Gnome Altyazılar GNOME iş masası mühiti üçün altyazı redaktorudur. O, video önbaxışı olan rahat istifadəçi interfeysi ilə altyazı yaratmağa, eyniləşdirməyə, çevirməyə və tərcümə etməyə imkan verir."
+
+#: data/org.gnome.GnomeSubtitles.appdata.xml.in:14
+msgid "A total of 22 subtitle formats are supported, including but not limited to: SubRip, MicroDVD, FAB Subtitler, MPlayer, Sub Station Alpha, MPSub and SubViewer."
+msgstr "SubRip, MicroDVD, FAB Subtitler, MPlayer, Sub Station Alpha, MPSub və SubViewer daxil olmaqla cəmi 22 altyazı formatı dəstəklənir."
+
+#: data/org.gnome.GnomeSubtitles.appdata.xml.in:31
+msgid "Main window"
+msgstr "Əsas pəncərə"
+
+#: data/org.gnome.GnomeSubtitles.desktop.in:4
+msgid "Subtitle Editor"
+msgstr "Altyazı redaktoru"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.GnomeSubtitles.desktop.in:14
+msgid "subtitles;video;captions;"
+msgstr "altyazı;video;subtitles;captions;"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:7
+msgid "Encodings shown in menu"
+msgstr "Menyuda göstərilən kodlaşdırmalar"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:8
+msgid "List of encodings shown in the File Open/Save dialogs."
+msgstr "Faylı açma/saxlama pəncərələrində göstərilən kodlaşdırmaların siyahısı."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:12
+msgid "File Open encoding option"
+msgstr "Fayl açma kodlaşdırması seçimi"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:13
+msgid "Encoding option to use by default when opening files. Possible values are: \"AutoDetect\" to use auto detection, \"RememberLastUsed\" to remember the last used encoding, \"CurrentLocale\" to use the current locale, and \"Specific\" to use a specific encoding. The encoding for \"RememberLastUsed\" and \"Specific\" is stored in the file_open_encoding key."
+msgstr "Faylları açanda standart istifadə olunacaq kodlaşdırma seçimi. Mümkün qiymətlər: avtomatik aşkarlama üçün “AutoDetect”, son istifadə olunan kodlaşdırma üçün “RememberLastUsed”, cari lokal üçün “CurrentLocale” və müəyyən kodlaşdırma üçün “Specific”. “RememberLastUsed” və “Specific” üçün kodlaşdırma file_open_encoding açarında saxlanılır."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:17
+msgid "File Open encoding"
+msgstr "Fayl açma kodlaşdırması"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:18
+msgid "Encoding to use when opening files. Besides the actual encoding, used when \"RememberLastUsed\" or \"Specific\" are set in the file_open_encoding_option key, other possible values are \"AutoDetect\" and \"CurrentLocale\"."
+msgstr "Faylları açanda istifadə olunacaq kodlaşdırma. file_open_encoding_option açarında “RememberLastUsed” və ya “Specific” təyin edildikdə istifadə olunan kodlaşdırmadan başqa, mümkün qiymətlər “AutoDetect” və “CurrentLocale”-dir."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:22
+msgid "Auto detection fallback encoding"
+msgstr "Avtomatik aşkarlamanın ehtiyat kodlaşdırması"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:23
+msgid "Encoding to use when auto detection fails."
+msgstr "Avtomatik aşkarlama uğursuz olanda istifadə olunacaq kodlaşdırma."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:27
+msgid "File Save encoding option"
+msgstr "Fayl saxlama kodlaşdırması seçimi"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:28
+msgid "Encoding option to use by default when saving files. Possible values are: \"KeepExisting\" to use the existing file's encoding, \"RememberLastUsed\" to remember the last used encoding, \"CurrentLocale\" to use the current locale, and \"Specific\" to use a specific encoding. The encoding for \"RememberLastUsed\" and \"Specific\" is stored in the file_save_encoding key."
+msgstr "Faylları saxlayanda standart istifadə olunacaq kodlaşdırma seçimi. Mümkün qiymətlər: mövcud faylın kodlaşdırması üçün “KeepExisting”, son istifadə olunan kodlaşdırma üçün “RememberLastUsed”, cari lokal üçün “CurrentLocale” və müəyyən kodlaşdırma üçün “Specific”. “RememberLastUsed” və “Specific” üçün kodlaşdırma file_save_encoding açarında saxlanılır."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:32
+msgid "File Save encoding"
+msgstr "Fayl saxlama kodlaşdırması"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:33
+msgid "Encoding to use when saving files. Besides the actual encoding, used when \"RememberLastUsed\" or \"Specific\" are set in the file_save_encoding_option key, other possible values are \"KeepExisting\" and \"CurrentLocale\"."
+msgstr "Faylları saxlayanda istifadə olunacaq kodlaşdırma. file_save_encoding_option açarında “RememberLastUsed” və ya “Specific” təyin edildikdə istifadə olunan kodlaşdırmadan başqa, mümkün qiymətlər “KeepExisting” və “CurrentLocale”-dir."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:37
+msgid "File Save format option"
+msgstr "Fayl saxlama formatı seçimi"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:38
+msgid "Subtitle format option to use by default when saving files. Possible values are: \"KeepExisting\" to use the existing file's format, \"RememberLastUsed\" to remember the last used format, and \"Specific\" to use a specific format. The subtitle format for \"RememberLastUsed\" and \"Specific\" is stored in the file_save_format key."
+msgstr "Faylları saxlayanda standart istifadə olunacaq altyazı formatı seçimi. Mümkün qiymətlər: mövcud faylın formatı üçün “KeepExisting”, son istifadə olunan format üçün “RememberLastUsed” və müəyyən format üçün “Specific”. “RememberLastUsed” və “Specific” üçün altyazı formatı file_save_format açarında saxlanılır."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:42
+msgid "File Save format"
+msgstr "Fayl saxlama formatı"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:43
+msgid "Subtitle format to use when saving files. Besides the actual format, used when \"RememberLastUsed\" or \"Specific\" are set in the file_save_format_option key, other possible values are \"KeepExisting\" and \"CurrentLocale\"."
+msgstr "Faylları saxlayanda istifadə olunacaq altyazı formatı. file_save_format_option açarında “RememberLastUsed” və ya “Specific” təyin edildikdə istifadə olunan formatdan başqa, mümkün qiymətlər “KeepExisting” və “CurrentLocale”-dir."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:47
+msgid "File Save newline option"
+msgstr "Fayl saxlamada sətir sonu seçimi"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:48
+msgid "Newline option to use by default when saving files. Possible values are: \"RememberLastUsed\" to remember the last used newline type, and \"Specific\" to use a specific newline type. The newline type for \"RememberLastUsed\" and \"Specific\" is stored in the file_save_newline key."
+msgstr "Faylları saxlayanda standart istifadə olunacaq sətir sonu seçimi. Mümkün qiymətlər: son istifadə olunan sətir sonu növü üçün “RememberLastUsed” və müəyyən növ üçün “Specific”. “RememberLastUsed” və “Specific” üçün sətir sonu növü file_save_newline açarında saxlanılır."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:52
+msgid "File Save newline"
+msgstr "Fayl saxlamada sətir sonu"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:53
+msgid "Newline type to use when saving files."
+msgstr "Faylları saxlayanda istifadə olunacaq sətir sonu növü."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:57
+msgid "Save translation when saving subtitles"
+msgstr "Altyazılar saxlanılanda tərcüməni də saxla"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:58
+msgid "Whether to save existing translations when saving subtitles."
+msgstr "Altyazılar saxlanılanda mövcud tərcümələrin saxlanılıb-saxlanılmayacağı."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:63
+msgid "Automatically choose the video file"
+msgstr "Video faylını avtomatik seç"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:64
+msgid "Whether to automatically choose the video file to open, when opening a subtitle file. A video file is chosen based on the name of the subtitle file."
+msgstr "Altyazı faylı açılanda video faylının avtomatik seçilib-seçilməyəcəyi. Video faylı altyazı faylının adına görə seçilir."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:68
+msgid "Apply reaction delay"
+msgstr "Reaksiya gecikməsini tətbiq et"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:69
+msgid "Whether to apply a reaction delay when setting the start or end times of a subtitle with the video playing."
+msgstr "Video oxudularkən altyazının başlanğıc və ya son vaxtı təyin ediləndə reaksiya gecikməsinin tətbiq edilib-edilməyəcəyi."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:73
+msgid "Reaction delay"
+msgstr "Reaksiya gecikməsi"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:74
+msgid "Time, in milliseconds, to subtract from the start or end times when setting them with the video playing."
+msgstr "Video oxudularkən başlanğıc və ya son vaxt təyin ediləndə ondan çıxılacaq millisaniyə ilə vaxt."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:78
+msgid "Seek the video on subtitles change"
+msgstr "Altyazı dəyişəndə videonu keçir"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:79
+msgid "Whether to seek the video to the start of the first subtitle when one or more subtitles are changed."
+msgstr "Bir və ya bir neçə altyazı dəyişdiriləndə videonun birinci altyazının başlanğıcına keçirilib-keçirilməyəcəyi."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:83
+msgid "Seek on change rewind"
+msgstr "Dəyişəndə geri çəkmə"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:84
+msgid "Time, in milliseconds, to rewind the video when seeking on subtitles change."
+msgstr "Altyazı dəyişəndə videonun geri çəkiləcəyi millisaniyə ilə vaxt."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:89
+msgid "View line lengths"
+msgstr "Sətir uzunluqlarını göstər"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:90
+msgid "Whether to view line lengths as characters counts in the subtitle list."
+msgstr "Altyazı siyahısında sətir uzunluqlarının simvol sayı kimi göstərilib-göstərilməyəcəyi."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:94
+msgid "Window width"
+msgstr "Pəncərə eni"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:95
+msgid "The width of the Main Window."
+msgstr "Əsas pəncərənin eni."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:99
+msgid "Window height"
+msgstr "Pəncərə hündürlüyü"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:100
+msgid "The height of the Main Window."
+msgstr "Əsas pəncərənin hündürlüyü."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:105
+msgid "Active spellcheck language for text"
+msgstr "Mətn üçün aktiv orfoqrafiya dili"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:106
+msgid "The language used to check the spelling of subtitle text."
+msgstr "Altyazı mətninin orfoqrafiyasını yoxlamaq üçün istifadə olunan dil."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:110
+msgid "Active spellcheck language for translation"
+msgstr "Tərcümə üçün aktiv orfoqrafiya dili"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:111
+msgid "The language used to check the spelling of subtitle translation."
+msgstr "Altyazı tərcüməsinin orfoqrafiyasını yoxlamaq üçün istifadə olunan dil."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:115
+msgid "Autocheck spelling"
+msgstr "Orfoqrafiyanı avtomatik yoxla"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:116
+msgid "Whether to automatically check the spelling of subtitle text."
+msgstr "Altyazı mətninin orfoqrafiyasının avtomatik yoxlanılıb-yoxlanılmayacağı."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:121
+msgid "Auto backup"
+msgstr "Avtomatik ehtiyat nüsxə"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:122
+msgid "Whether to automatically backup files. A copy of the file will be periodically saved with a ~ suffix."
+msgstr "Faylların ehtiyat nüsxəsinin avtomatik yaradılıb-yaradılmayacağı. Faylın surəti vaxtaşırı ~ sonluğu ilə saxlanılacaq."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:126
+msgid "Backup time"
+msgstr "Ehtiyat nüsxə vaxtı"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:127
+msgid "Time interval, in seconds, to automatically backup files. A minimum of 30 seconds is recommended."
+msgstr "Faylların ehtiyat nüsxəsinin avtomatik yaradılması üçün saniyə ilə aralıq. Ən azı 30 saniyə tövsiyə olunur."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:132
+msgid "Time step increment"
+msgstr "Vaxt addımı"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:133
+msgid "Time, in milliseconds, to add or subtract when adjusting times in spinbutton controls (e.g., start, end and duration)."
+msgstr "Sayğac idarəetmələrində (məs. başlanğıc, son və müddət) vaxtı tənzimləyəndə əlavə ediləcək və ya çıxılacaq millisaniyə ilə vaxt."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:137
+msgid "Frames step increment"
+msgstr "Kadr addımı"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:138
+msgid "Frames to add or subtract when adjusting frames in spinbutton controls (e.g., start, end and duration)."
+msgstr "Sayğac idarəetmələrində (məs. başlanğıc, son və müddət) kadrları tənzimləyəndə əlavə ediləcək və ya çıxılacaq kadrlar."
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:142
+msgid "Time between subtitles"
+msgstr "Altyazılar arasındakı vaxt"
+
+#: data/org.gnome.GnomeSubtitles.gschema.xml:143
+msgid "Recommended time between subtitles, in milliseconds, used for example when splitting a subtitle in two."
+msgstr "Altyazılar arasında tövsiyə olunan millisaniyə ilə vaxt; məsələn, altyazını ikiyə böləndə istifadə olunur."
+
+#: src/External/GStreamer/GstBackend.cs:193
+msgid "The file contains no video or audio."
+msgstr "Faylda video və ya səs yoxdur."
+
+#: src/External/GStreamer/GstBackend.cs:355
+msgid "Unable to obtain the complete media information."
+msgstr "Medianın tam məlumatını almaq mümkün olmadı."
+
+#: src/Glade/MainWindow.ui:49
+msgid "_File"
+msgstr "_Fayl"
+
+#: src/Glade/MainWindow.ui:59 src/Glade/MainWindow.ui:115
+msgid "_New"
+msgstr "_Yeni"
+
+#: src/Glade/MainWindow.ui:69 src/Glade/MainWindow.ui:124 src/Glade/MainWindow.ui:703
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/Glade/MainWindow.ui:79 src/Glade/MainWindow.ui:146
+msgid "_Save"
+msgstr "_Saxla"
+
+#: src/Glade/MainWindow.ui:89 src/Glade/MainWindow.ui:156
+msgid "Save _As"
+msgstr "_Fərqli saxla"
+
+#: src/Glade/MainWindow.ui:105
+msgid "_Translation"
+msgstr "_Tərcümə"
+
+#: src/Glade/MainWindow.ui:135
+msgid "_Reload"
+msgstr "_Yenilə"
+
+#: src/Glade/MainWindow.ui:166 src/Glade/MainWindow.ui:209 src/Glade/MainWindow.ui:713
+msgid "_Close"
+msgstr "_Bağla"
+
+#: src/Glade/MainWindow.ui:185
+msgid "_Headers"
+msgstr "_Başlıqlar"
+
+#: src/Glade/MainWindow.ui:194
+msgid "_Properties"
+msgstr "_Xüsusiyyətlər"
+
+#: src/Glade/MainWindow.ui:219
+msgid "_Quit"
+msgstr "_Çıx"
+
+#: src/Glade/MainWindow.ui:233
+msgid "_Edit"
+msgstr "_Redaktə et"
+
+#: src/Glade/MainWindow.ui:243
+msgid "_Undo"
+msgstr "_Geri qaytar"
+
+#: src/Glade/MainWindow.ui:253
+msgid "_Redo"
+msgstr "_Təkrarla"
+
+#: src/Glade/MainWindow.ui:270
+msgid "Cu_t"
+msgstr "_Kəs"
+
+#: src/Glade/MainWindow.ui:280
+msgid "_Copy"
+msgstr "_Kopyala"
+
+#: src/Glade/MainWindow.ui:290
+msgid "_Paste"
+msgstr "_Yapışdır"
+
+#: src/Glade/MainWindow.ui:306
+msgid "_Format"
+msgstr "_Formatla"
+
+#: src/Glade/MainWindow.ui:316
+msgid "_Bold"
+msgstr "_Qalın"
+
+#: src/Glade/MainWindow.ui:326
+msgid "_Italic"
+msgstr "_Kursiv"
+
+#: src/Glade/MainWindow.ui:336
+msgid "_Underline"
+msgstr "_Altından xətt"
+
+#: src/Glade/MainWindow.ui:356
+msgid "_Split Lines"
+msgstr "Sətirləri _böl"
+
+#: src/Glade/MainWindow.ui:366
+msgid "_Merge Lines"
+msgstr "Sətirləri _birləşdir"
+
+#: src/Glade/MainWindow.ui:382
+msgid "_Insert Subtitle"
+msgstr "Altyazı _daxil et"
+
+#: src/Glade/MainWindow.ui:392
+msgid "_Before"
+msgstr "Ə_vvəl"
+
+#: src/Glade/MainWindow.ui:402
+msgid "_After"
+msgstr "_Sonra"
+
+#: src/Glade/MainWindow.ui:412
+msgid "At _Video Position"
+msgstr "_Videonun mövqeyində"
+
+#: src/Glade/MainWindow.ui:426
+msgid "_Delete Subtitles"
+msgstr "Altyazıları _sil"
+
+#: src/Glade/MainWindow.ui:441
+msgid "Pr_eferences"
+msgstr "_Seçimlər"
+
+#: src/Glade/MainWindow.ui:454
+msgid "_View"
+msgstr "_Görünüş"
+
+#: src/Glade/MainWindow.ui:464
+msgid "_Frames"
+msgstr "_Kadrlar"
+
+#: src/Glade/MainWindow.ui:475
+msgid "_Times"
+msgstr "_Vaxtlar"
+
+#: src/Glade/MainWindow.ui:492
+msgid "_Line Lengths"
+msgstr "_Sətir uzunluqları"
+
+#: src/Glade/MainWindow.ui:507
+msgid "_Video"
+msgstr "_Video"
+
+#: src/Glade/MainWindow.ui:516
+msgid "Video _Subtitles"
+msgstr "Video _altyazıları"
+
+#: src/Glade/MainWindow.ui:526
+msgid "_Text"
+msgstr "_Mətn"
+
+#: src/Glade/MainWindow.ui:537
+msgid "Translatio_n"
+msgstr "_Tərcümə"
+
+#: src/Glade/MainWindow.ui:556
+msgid "_Search"
+msgstr "_Axtar"
+
+#: src/Glade/MainWindow.ui:566
+msgid "_Find"
+msgstr "_Tap"
+
+#: src/Glade/MainWindow.ui:576
+msgid "Find Ne_xt"
+msgstr "_Növbətini tap"
+
+#: src/Glade/MainWindow.ui:587
+msgid "Find Pre_vious"
+msgstr "Ə_vvəlkini tap"
+
+#: src/Glade/MainWindow.ui:604 src/GnomeSubtitles/Dialog/SearchDialog.cs:172
+msgid "_Replace"
+msgstr "_Əvəz et"
+
+#: src/Glade/MainWindow.ui:618
+msgid "T_imings"
+msgstr "_Vaxtlama"
+
+#: src/Glade/MainWindow.ui:628
+msgid "_Input Frame Rate"
+msgstr "_Giriş kadr sürəti"
+
+#: src/Glade/MainWindow.ui:642
+msgid "_Current Frame Rate"
+msgstr "_Cari kadr sürəti"
+
+#: src/Glade/MainWindow.ui:662
+msgid "_Synchronize"
+msgstr "_Eyniləşdir"
+
+#: src/Glade/MainWindow.ui:671
+msgid "_Adjust"
+msgstr "_Düzəliş et"
+
+#: src/Glade/MainWindow.ui:680
+msgid "Sh_ift"
+msgstr "_Sürüşdür"
+
+#: src/Glade/MainWindow.ui:693
+msgid "Vide_o"
+msgstr "Vide_o"
+
+#: src/Glade/MainWindow.ui:729
+msgid "_Play / Pause"
+msgstr "_Oxut / Fasilə ver"
+
+#: src/Glade/MainWindow.ui:741
+msgid "_Loop Selection"
+msgstr "Seçimi _təkrarla"
+
+#: src/Glade/MainWindow.ui:752
+msgid "R_ewind"
+msgstr "_Geri çək"
+
+#: src/Glade/MainWindow.ui:764
+msgid "_Forward"
+msgstr "_İrəli"
+
+#: src/Glade/MainWindow.ui:782
+msgid "_Seek to…"
+msgstr "_Buraya keç…"
+
+#: src/Glade/MainWindow.ui:793
+msgid "Seek _to Selection"
+msgstr "_Seçimə keç"
+
+#: src/Glade/MainWindow.ui:805
+msgid "Select _Nearest Subtitle"
+msgstr "Ən _yaxın altyazını seç"
+
+#: src/Glade/MainWindow.ui:817
+msgid "A_uto Select Subtitle"
+msgstr "Altyazını _avtomatik seç"
+
+#: src/Glade/MainWindow.ui:834
+msgid "Set Subtitle St_art"
+msgstr "Altyazının _başlanğıcını təyin et"
+
+#: src/Glade/MainWindow.ui:845
+msgid "Set Subtitle En_d"
+msgstr "Altyazının _sonunu təyin et"
+
+#: src/Glade/MainWindow.ui:859
+msgid "_Tools"
+msgstr "_Alətlər"
+
+#: src/Glade/MainWindow.ui:870
+msgid "_Autocheck Spelling"
+msgstr "Orfoqrafiyanı _avtomatik yoxla"
+
+#: src/Glade/MainWindow.ui:881
+msgid "Set _Languages"
+msgstr "_Dilləri təyin et"
+
+#: src/Glade/MainWindow.ui:894
+msgid "_Help"
+msgstr "_Kömək"
+
+#: src/Glade/MainWindow.ui:904
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: src/Glade/MainWindow.ui:919
+msgid "_Donate"
+msgstr "İ_anə et"
+
+#: src/Glade/MainWindow.ui:934
+msgid "Request a New _Feature"
+msgstr "Yeni _imkan istə"
+
+#: src/Glade/MainWindow.ui:943
+msgid "Report a _Bug"
+msgstr "_Xəta barədə bildir"
+
+#: src/Glade/MainWindow.ui:958
+msgid "_About"
+msgstr "_Haqqında"
+
+#: src/Glade/MainWindow.ui:982
+msgid "New File"
+msgstr "Yeni fayl"
+
+#: src/Glade/MainWindow.ui:996 src/GnomeSubtitles/Dialog/FileOpenDialog.cs:52
+msgid "Open File"
+msgstr "Faylı aç"
+
+#: src/Glade/MainWindow.ui:1010
+msgid "Save File"
+msgstr "Faylı saxla"
+
+#: src/Glade/MainWindow.ui:1119
+msgid "Insert"
+msgstr "Insert"
+
+#: src/Glade/MainWindow.ui:1133
+msgid "Delete"
+msgstr "Sil"
+
+#: src/Glade/MainWindow.ui:1233 src/GnomeSubtitles/Ui/VideoPreview/VideoPosition.cs:193
+msgid "Time"
+msgstr "Vaxt"
+
+#: src/Glade/MainWindow.ui:1265 src/GnomeSubtitles/Ui/View/SubtitleView.cs:259
+msgid "Duration"
+msgstr "Müddət"
+
+#: src/Glade/MainWindow.ui:1322
+msgid "Sets the subtitle Start to the current video position"
+msgstr "Altyazının başlanğıcını videonun cari mövqeyinə təyin edir"
+
+#: src/Glade/MainWindow.ui:1344
+msgid "Sets the subtitle End to the current video position"
+msgstr "Altyazının sonunu videonun cari mövqeyinə təyin edir"
+
+#: src/Glade/MainWindow.ui:1367
+msgid "Sets the subtitle Start and End while the video is playing. Keep the button pressed for the duration of each subtitle."
+msgstr "Video oxudularkən altyazının başlanğıcını və sonunu təyin edir. Hər altyazının müddəti boyunca düyməni basılı saxlayın."
+
+#: src/Glade/MainWindow.ui:1594
+msgid "1.0x"
+msgstr "1.0x"
+
+#: src/Glade/MainWindow.ui:1723 src/Glade/MainWindow.ui:1737
+msgid ""
+"Tip: use Ctrl+Plus/Minus and Alt+Plus/Minus (on the numpad) to adjust start and end timings.\n"
+"Shift+Plus/Minus (on the numpad) shifts timings."
+msgstr ""
+"Məsləhət: başlanğıc və son vaxtlarını tənzimləmək üçün Ctrl+Üstəgəl/Çıxma və Alt+Üstəgəl/Çıxma (rəqəm klaviaturasında) istifadə edin.\n"
+"Shift+Üstəgəl/Çıxma (rəqəm klaviaturasında) vaxtları sürüşdürür."
+
+#. This is the start time/frame of a subtitle.
+#: src/Glade/MainWindow.ui:1726 src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:102 src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:128
+msgid "Start:"
+msgstr "Başlanğıc:"
+
+#: src/Glade/MainWindow.ui:1740
+msgid "End:"
+msgstr "Son:"
+
+#. This is the duration of a subtitle.
+#: src/Glade/MainWindow.ui:1752
+msgid "Duration:"
+msgstr "Müddət:"
+
+#: src/GnomeSubtitles/Core/Command/AdjustTimingsCommand.cs:28
+msgid "Adjusting timings"
+msgstr "Vaxtlar tənzimlənir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeFrameRateCommand.cs:48
+msgid "Changing Input Frame Rate"
+msgstr "Giriş kadr sürəti dəyişdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeFrameRateCommand.cs:68
+msgid "Changing Video Frame Rate"
+msgstr "Videonun kadr sürəti dəyişdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeStyleCommand.cs:56
+msgid "Toggling Bold"
+msgstr "Qalın dəyişdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeStyleCommand.cs:67
+msgid "Toggling Italic"
+msgstr "Kursiv dəyişdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeStyleCommand.cs:78
+msgid "Toggling Underline"
+msgstr "Altdan xətt dəyişdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeTimingCommand.cs:74
+msgid "Editing Start"
+msgstr "Başlanğıc redaktə edilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeTimingCommand.cs:98
+msgid "Editing End"
+msgstr "Son redaktə edilir"
+
+#: src/GnomeSubtitles/Core/Command/ChangeTimingCommand.cs:120
+msgid "Editing Duration"
+msgstr "Müddət redaktə edilir"
+
+#: src/GnomeSubtitles/Core/Command/CommandManager.cs:71 src/GnomeSubtitles/Ui/Menus.cs:708
+msgid "Undo"
+msgstr "Geri qaytar"
+
+#: src/GnomeSubtitles/Core/Command/CommandManager.cs:80 src/GnomeSubtitles/Ui/Menus.cs:718
+msgid "Redo"
+msgstr "Təkrarla"
+
+#: src/GnomeSubtitles/Core/Command/DeleteSubtitlesCommand.cs:28
+msgid "Deleting Subtitles"
+msgstr "Altyazılar silinir"
+
+#: src/GnomeSubtitles/Core/Command/DeleteTextCommand.cs:26 src/GnomeSubtitles/Core/Command/InsertTextCommand.cs:26
+msgid "Editing Text"
+msgstr "Mətn redaktə edilir"
+
+#: src/GnomeSubtitles/Core/Command/DeleteTranslationCommand.cs:26 src/GnomeSubtitles/Core/Command/InsertTranslationCommand.cs:26
+msgid "Editing Translation"
+msgstr "Tərcümə redaktə edilir"
+
+#: src/GnomeSubtitles/Core/Command/InsertSubtitleCommand.cs:28
+msgid "Inserting Subtitle"
+msgstr "Altyazı daxil edilir"
+
+#: src/GnomeSubtitles/Core/Command/MergeSubtitlesCommand.cs:30
+msgid "Merging subtitles"
+msgstr "Altyazılar birləşdirilir"
+
+#: src/GnomeSubtitles/Core/Command/ReplaceAllCommand.cs:32
+msgid "Replacing All"
+msgstr "Hamısı əvəz edilir"
+
+#: src/GnomeSubtitles/Core/Command/ShiftTimingsCommand.cs:30
+msgid "Shifting timings"
+msgstr "Vaxtlar sürüşdürülür"
+
+#: src/GnomeSubtitles/Core/Command/SplitSubtitlesCommand.cs:32
+msgid "Splitting subtitles"
+msgstr "Altyazılar bölünür"
+
+#: src/GnomeSubtitles/Core/Command/SynchronizeTimingsCommand.cs:29
+msgid "Synchronizing timings"
+msgstr "Vaxtlar eyniləşdirilir"
+
+#: src/GnomeSubtitles/Core/Command/VideoSetSubtitleTimingCommand.cs:26
+msgid "Setting Subtitle Start"
+msgstr "Altyazının başlanğıcı təyin edilir"
+
+#: src/GnomeSubtitles/Core/Command/VideoSetSubtitleTimingCommand.cs:45
+msgid "Setting Subtitle End"
+msgstr "Altyazının sonu təyin edilir"
+
+#. To translators: this is the filename for new files (before being saved for the first time)
+#: src/GnomeSubtitles/Core/Document.cs:113
+msgid "Unsaved Subtitles"
+msgstr "Saxlanılmamış altyazılar"
+
+#. To translators: this defines the name of a translation file. {0}=filename, {1}=language. Example: MovieName (fr translation)
+#: src/GnomeSubtitles/Core/Document.cs:122
+#, csharp-format
+msgid "{0} ({1} translation)"
+msgstr "{0} ({1} tərcüməsi)"
+
+#: src/GnomeSubtitles/Core/Document.cs:122
+#, csharp-format
+msgid "{0} (translation)"
+msgstr "{0} (tərcümə)"
+
+#. GEOSTD8, HZ not used
+#: src/GnomeSubtitles/Core/Encodings.cs:39 src/GnomeSubtitles/Core/Encodings.cs:51 src/GnomeSubtitles/Core/Encodings.cs:84 src/GnomeSubtitles/Core/Encodings.cs:109
+msgid "Western"
+msgstr "Qərb"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:40 src/GnomeSubtitles/Core/Encodings.cs:85
+msgid "Central European"
+msgstr "Mərkəzi Avropa"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:41
+msgid "South European"
+msgstr "Cənubi Avropa"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:42 src/GnomeSubtitles/Core/Encodings.cs:49 src/GnomeSubtitles/Core/Encodings.cs:114
+msgid "Baltic"
+msgstr "Baltik"
+
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:43 src/GnomeSubtitles/Core/Encodings.cs:86 src/GnomeSubtitles/Core/Encodings.cs:94 src/GnomeSubtitles/Core/Encodings.cs:100 src/GnomeSubtitles/Core/Encodings.cs:108
+msgid "Cyrillic"
+msgstr "Kiril"
+
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:44 src/GnomeSubtitles/Core/Encodings.cs:92 src/GnomeSubtitles/Core/Encodings.cs:113
+msgid "Arabic"
+msgstr "Ərəb"
+
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:45 src/GnomeSubtitles/Core/Encodings.cs:95 src/GnomeSubtitles/Core/Encodings.cs:110
+msgid "Greek"
+msgstr "Yunan"
+
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:46 src/GnomeSubtitles/Core/Encodings.cs:90 src/GnomeSubtitles/Core/Encodings.cs:112
+msgid "Hebrew"
+msgstr "İvrit"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:47 src/GnomeSubtitles/Core/Encodings.cs:87 src/GnomeSubtitles/Core/Encodings.cs:111
+msgid "Turkish"
+msgstr "Türk"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:48 src/GnomeSubtitles/Core/Encodings.cs:93
+msgid "Nordic"
+msgstr "Skandinaviya"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:50
+msgid "Celtic"
+msgstr "Kelt"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:52
+msgid "Romanian"
+msgstr "Rumın"
+
+#. ISO-8859-8-I not used
+#. Added
+#. Little endian
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:55 src/GnomeSubtitles/Core/Encodings.cs:57 src/GnomeSubtitles/Core/Encodings.cs:58 src/GnomeSubtitles/Core/Encodings.cs:59 src/GnomeSubtitles/Core/Encodings.cs:60 src/GnomeSubtitles/Core/Encodings.cs:61 src/GnomeSubtitles/Core/Encodings.cs:62 src/GnomeSubtitles/Core/Encodings.cs:63 src/GnomeSubtitles/Core/Encodings.cs:64
+msgid "Unicode"
+msgstr "Unicode"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:57
+msgid "UTF-8 without BOM"
+msgstr "BOM-suz UTF-8"
+
+#. Added
+#. UCS-2 and UCS-4 not used
+#: src/GnomeSubtitles/Core/Encodings.cs:67 src/GnomeSubtitles/Core/Encodings.cs:68
+msgid "Chinese Traditional"
+msgstr "Ənənəvi Çin"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:69
+msgid "Cyrillic/Russian"
+msgstr "Kiril/Rus"
+
+#. ARMSCII-8 not used
+#. Added
+#. Added
+#. ISO-IR-111, KOI8R, KOI8U not used
+#: src/GnomeSubtitles/Core/Encodings.cs:72 src/GnomeSubtitles/Core/Encodings.cs:73 src/GnomeSubtitles/Core/Encodings.cs:97 src/GnomeSubtitles/Core/Encodings.cs:104
+msgid "Japanese"
+msgstr "Yapon"
+
+#. EUC-JP-MS not used
+#: src/GnomeSubtitles/Core/Encodings.cs:76 src/GnomeSubtitles/Core/Encodings.cs:98 src/GnomeSubtitles/Core/Encodings.cs:99
+msgid "Korean"
+msgstr "Koreya"
+
+#. EUC-TW not used
+#: src/GnomeSubtitles/Core/Encodings.cs:79 src/GnomeSubtitles/Core/Encodings.cs:80 src/GnomeSubtitles/Core/Encodings.cs:81
+msgid "Chinese Simplified"
+msgstr "Sadələşdirilmiş Çin"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:88
+msgid "Portuguese"
+msgstr "Portuqal"
+
+#. Added
+#: src/GnomeSubtitles/Core/Encodings.cs:89
+msgid "Icelandic"
+msgstr "İsland"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:91
+msgid "French Canadian"
+msgstr "Kanada fransızcası"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:101
+msgid "Cyrillic/Ukrainian"
+msgstr "Kiril/Ukrayna"
+
+#. TCVN, TIS-620, UHC, VISCII not used
+#: src/GnomeSubtitles/Core/Encodings.cs:107
+msgid "Central"
+msgstr "Mərkəzi"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:115
+msgid "Vietnamese"
+msgstr "Vyetnam"
+
+#: src/GnomeSubtitles/Core/Encodings.cs:126
+msgid "Current Locale"
+msgstr "Cari lokal"
+
+#: src/GnomeSubtitles/Core/SpellLanguage.cs:30
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: src/GnomeSubtitles/Dialog/AboutDialog.cs:41
+msgid "About Gnome Subtitles"
+msgstr "Gnome Altyazılar haqqında"
+
+#: src/GnomeSubtitles/Dialog/DialogStrings.cs:26
+msgid "_All subtitles"
+msgstr "_Bütün altyazılar"
+
+#: src/GnomeSubtitles/Dialog/DialogStrings.cs:27
+msgid "_Selected subtitles"
+msgstr "_Seçilmiş altyazılar"
+
+#: src/GnomeSubtitles/Dialog/DialogStrings.cs:28
+msgid "Subtitles between those selected and the _first"
+msgstr "Seçilənlərlə _birinci arasındakı altyazılar"
+
+#: src/GnomeSubtitles/Dialog/DialogStrings.cs:29
+msgid "Subtitles between those selected and the _last"
+msgstr "Seçilənlərlə so_nuncu arasındakı altyazılar"
+
+#: src/GnomeSubtitles/Dialog/EncodingsDialog.cs:56
+msgid "Character Encodings"
+msgstr "Simvol kodlaşdırmaları"
+
+#. Left part: Available VBox
+#: src/GnomeSubtitles/Dialog/EncodingsDialog.cs:69
+msgid "Available Encodings"
+msgstr "Əlçatan kodlaşdırmalar"
+
+#. Right part: Shown VBox
+#: src/GnomeSubtitles/Dialog/EncodingsDialog.cs:86
+msgid "Chosen Encodings"
+msgstr "Seçilmiş kodlaşdırmalar"
+
+#: src/GnomeSubtitles/Dialog/EncodingsDialog.cs:140
+msgid "Description"
+msgstr "Təsvir"
+
+#: src/GnomeSubtitles/Dialog/EncodingsDialog.cs:144
+msgid "Encoding"
+msgstr "Kodlaşdırma"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:49
+msgid "Headers"
+msgstr "Başlıqlar"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:65 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:93 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:109 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:136 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:153
+msgid "Title:"
+msgstr "Başlıq:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:67 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:82 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:97 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:138 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:155
+msgid "Author:"
+msgstr "Müəllif:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:69
+msgid "Artist:"
+msgstr "İfaçı:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:71
+msgid "Album:"
+msgstr "Albom:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:73
+msgid "By:"
+msgstr "Müəllif:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:75
+msgid "Version:"
+msgstr "Versiya:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:77 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:142 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:159
+msgid "Program:"
+msgstr "Proqram:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:84 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:140 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:157
+msgid "Source:"
+msgstr "Mənbə:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:86
+msgid "Date:"
+msgstr "Tarix:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:88
+msgid "Frame Rate:"
+msgstr "Kadr sürəti:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:95
+msgid "File:"
+msgstr "Fayl:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:99
+msgid "Note:"
+msgstr "Qeyd:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:101
+msgid "Media Type:"
+msgstr "Media növü:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:103
+msgid "Audio"
+msgstr "Səs"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:104 src/GnomeSubtitles/Ui/Menus.cs:38
+msgid "Video"
+msgstr "Video"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:111
+msgid "Original Script:"
+msgstr "İlkin skript:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:113
+msgid "Original Translation:"
+msgstr "İlkin tərcümə:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:115
+msgid "Original Editing:"
+msgstr "İlkin redaktə:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:117
+msgid "Original Timing:"
+msgstr "İlkin vaxtlama:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:119
+msgid "Original Script Checking:"
+msgstr "İlkin skriptin yoxlanılması:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:121
+msgid "Script Updated By:"
+msgstr "Skripti yeniləyən:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:123
+msgid "Collisions:"
+msgstr "Toqquşmalar:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:125
+msgid "Timer:"
+msgstr "Taymer:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:127
+msgid "Play Res X:"
+msgstr "Oxutma icazəsi X:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:129
+msgid "Play Res Y:"
+msgstr "Oxutma icazəsi Y:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:131
+msgid "Play Depth:"
+msgstr "Oxutma dərinliyi:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:144 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:161
+msgid "File Path:"
+msgstr "Fayl yolu:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:146 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:171
+msgid "Delay:"
+msgstr "Gecikmə:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:148 src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:173
+msgid "CD Track:"
+msgstr "CD treki:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:163
+msgid "Font Name:"
+msgstr "Şriftin adı:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:165
+msgid "Font Color:"
+msgstr "Şriftin rəngi:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:167
+msgid "Font Style:"
+msgstr "Şriftin üslubu:"
+
+#: src/GnomeSubtitles/Dialog/FileHeadersDialog.cs:169
+msgid "Font Size:"
+msgstr "Şriftin ölçüsü:"
+
+#: src/GnomeSubtitles/Dialog/FileOpenDialog.cs:111
+msgid "Video to Open:"
+msgstr "Açılacaq video:"
+
+#: src/GnomeSubtitles/Dialog/FileOpenDialog.cs:126 src/GnomeSubtitles/Dialog/FileSaveDialog.cs:107
+msgid "Character Encoding:"
+msgstr "Simvol kodlaşdırması:"
+
+#: src/GnomeSubtitles/Dialog/FileOpenDialog.cs:208
+msgid "None"
+msgstr "Heç biri"
+
+#: src/GnomeSubtitles/Dialog/FileOpenDialog.cs:276 src/GnomeSubtitles/Dialog/VideoOpenDialog.cs:102
+msgid "All Files"
+msgstr "Bütün fayllar"
+
+#: src/GnomeSubtitles/Dialog/FileOpenDialog.cs:283
+msgid "All Subtitle Files"
+msgstr "Bütün altyazı faylları"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:42
+msgid "File Properties"
+msgstr "Faylın xüsusiyyətləri"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:49
+msgid "File Name"
+msgstr "Fayl adı"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:52
+msgid "Path"
+msgstr "Yol"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:55
+msgid "Character Encoding"
+msgstr "Simvol kodlaşdırması"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:58
+msgid "Subtitle Format"
+msgstr "Altyazı formatı"
+
+#: src/GnomeSubtitles/Dialog/FilePropertiesDialog.cs:61
+msgid "Timing Mode"
+msgstr "Vaxtlama rejimi"
+
+#: src/GnomeSubtitles/Dialog/FileSaveDialog.cs:41
+msgid "Save As"
+msgstr "Fərqli saxla"
+
+#: src/GnomeSubtitles/Dialog/FileSaveDialog.cs:100
+msgid "Subtitle Format:"
+msgstr "Altyazı formatı:"
+
+#: src/GnomeSubtitles/Dialog/FileSaveDialog.cs:114
+msgid "Line Ending:"
+msgstr "Sətir sonu:"
+
+#: src/GnomeSubtitles/Dialog/FileTranslationOpenDialog.cs:27
+msgid "Open Translation File"
+msgstr "Tərcümə faylını aç"
+
+#: src/GnomeSubtitles/Dialog/FileTranslationSaveDialog.cs:27
+msgid "Save Translation As"
+msgstr "Tərcüməni fərqli saxla"
+
+#: src/GnomeSubtitles/Dialog/Message/ErrorDialog.cs:40
+msgid "An unknown error has occurred. Please report a bug and include this error name:"
+msgstr "Naməlum xəta baş verdi. Xəta hesabatı göndərin və bu xəta adını daxil edin:"
+
+#. Strings
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:32
+msgid "Could not save the file"
+msgstr "Faylı saxlamaq mümkün olmadı"
+
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:33
+msgid "Save to another file"
+msgstr "Başqa faylda saxla"
+
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:61 src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:76
+msgid "You have run out of memory. Please close some programs and try again."
+msgstr "Yaddaşınız bitdi. Bəzi proqramları bağlayın və yenidən cəhd edin."
+
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:63 src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:78
+msgid "An I/O error has occurred."
+msgstr "Giriş/çıxış xətası baş verdi."
+
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:65
+msgid "You do not have the permissions necessary to save the file."
+msgstr "Faylı saxlamaq üçün lazımi icazələriniz yoxdur."
+
+#: src/GnomeSubtitles/Dialog/Message/FileSaveErrorDialog.cs:67 src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:82
+msgid "The specified file is invalid."
+msgstr "Göstərilən fayl yararsızdır."
+
+#. Strings
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:32
+msgid "If you don't save, all your changes will be permanently lost."
+msgstr "Saxlamasanız, bütün dəyişiklikləriniz həmişəlik itəcək."
+
+#. Strings
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:90
+#, csharp-format
+msgid "Save the changes to subtitles \"{0}\" before creating new subtitles?"
+msgstr "Yeni altyazılar yaratmazdan əvvəl “{0}” altyazılarındakı dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:91
+msgid "Create without Saving"
+msgstr "Saxlamadan yarat"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:110
+#, csharp-format
+msgid "Save the changes to translation \"{0}\" before creating new subtitles?"
+msgstr "Yeni altyazılar yaratmazdan əvvəl “{0}” tərcüməsindəki dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:117
+#, csharp-format
+msgid "Save the changes to translation \"{0}\" before creating a new translation?"
+msgstr "Yeni tərcümə yaratmazdan əvvəl “{0}” tərcüməsindəki dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:127
+#, csharp-format
+msgid "Save the changes to subtitles \"{0}\" before opening?"
+msgstr "Açmazdan əvvəl “{0}” altyazılarındakı dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:128
+msgid "Open without Saving"
+msgstr "Saxlamadan aç"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:147
+#, csharp-format
+msgid "Save the changes to translation \"{0}\" before opening?"
+msgstr "Açmazdan əvvəl “{0}” tərcüməsindəki dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:156
+#, csharp-format
+msgid "Save the changes to subtitles \"{0}\" before closing?"
+msgstr "Bağlamazdan əvvəl “{0}” altyazılarındakı dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:157
+msgid "Close without Saving"
+msgstr "Saxlamadan bağla"
+
+#: src/GnomeSubtitles/Dialog/Message/SaveConfirmationDialog.cs:175
+#, csharp-format
+msgid "Save the changes to translation \"{0}\" before closing?"
+msgstr "Bağlamazdan əvvəl “{0}” tərcüməsindəki dəyişikliklər saxlanılsın?"
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:32
+#, csharp-format
+msgid "Could not open the file {0}."
+msgstr "{0} faylını açmaq mümkün olmadı."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:33 src/GnomeSubtitles/Dialog/Message/VideoFileOpenErrorDialog.cs:28
+msgid "Open another file"
+msgstr "Başqa fayl aç"
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:72
+msgid "Unable to detect the subtitle format. Please check that the file type is supported."
+msgstr "Altyazı formatını aşkarlamaq mümkün olmadı. Fayl növünün dəstəkləndiyini yoxlayın."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:74
+msgid "The encoding used is not supported by your system. Please choose another encoding."
+msgstr "İstifadə olunan kodlaşdırma sisteminiz tərəfindən dəstəklənmir. Başqa kodlaşdırma seçin."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:80
+msgid "You do not have the permissions necessary to open the file."
+msgstr "Faylı açmaq üçün lazım olan icazələriniz yoxdur."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:84
+msgid "The file could not be found."
+msgstr "Fayl tapılmadı."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:86
+msgid "The file appears to be too large for a text-based subtitle file."
+msgstr "Fayl mətn əsaslı altyazı faylı üçün çox böyük görünür."
+
+#: src/GnomeSubtitles/Dialog/Message/SubtitleFileOpenErrorDialog.cs:88
+msgid "The file path appears to be invalid."
+msgstr "Fayl yolu yararsız görünür."
+
+#: src/GnomeSubtitles/Dialog/Message/VideoFileOpenErrorDialog.cs:27
+#, csharp-format
+msgid "Could not play the file '{0}'."
+msgstr "“{0}” faylını oxutmaq mümkün olmadı."
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:51
+msgid "Preferences"
+msgstr "Seçimlər"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:58
+msgid "Files"
+msgstr "Fayllar"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:59
+msgid "Editing"
+msgstr "Redaktə"
+
+#. Translation File Saving
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:73
+msgid "When saving subtitle files, automatically save their _translation"
+msgstr "Altyazı faylları saxlanılanda _tərcümələrini də avtomatik saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:76
+msgid "Translation File Saving"
+msgstr "Tərcümə faylının saxlanılması"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:85
+msgid "Character _encoding to use:"
+msgstr "İstifadə olunacaq _simvol kodlaşdırması:"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:91
+msgid "If auto detection _fails, use:"
+msgstr "Avtomatik aşkarlama _uğursuz olsa, bunu istifadə et:"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:97
+msgid "Automatically choose the _video file to open"
+msgstr "Açılacaq _video faylını avtomatik seç"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:102
+msgid "File Open Dialog"
+msgstr "Fayl açma pəncərəsi"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:111
+msgid "_Subtitle format to use:"
+msgstr "İstifadə olunacaq altyazı _formatı:"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:117
+msgid "Ch_aracter encoding to use:"
+msgstr "İstifadə olunacaq s_imvol kodlaşdırması:"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:123
+msgid "_Newline type to use:"
+msgstr "İstifadə olunacaq _sətir sonu növü:"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:129
+msgid "File Save As Dialog"
+msgstr "Faylı fərqli saxlama pəncərəsi"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:137
+msgid "Create a _backup copy of files every"
+msgstr "Faylların _ehtiyat nüsxəsini yarat, hər"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:150
+msgid "minutes"
+msgstr "dəqiqə"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:152
+msgid "Backup"
+msgstr "Ehtiyat nüsxə"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:165
+msgid "_Seek the video to the selected subtitle when changing timings"
+msgstr "Vaxtlar dəyişəndə videonu seçilmiş altyazıya _keçir"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:171
+msgid "Play"
+msgstr "Oxut"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:178
+msgid "ms before the actual start to help review new timings"
+msgstr "ms başlanğıcdan əvvəl oxut ki, yeni vaxtları yoxlamaq asan olsun"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:181
+msgid "Video Seeking"
+msgstr "Videoda mövqe dəyişmə"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:187
+msgid "Leave"
+msgstr "Saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:193
+msgid "ms between subtitles when inserting or splitting"
+msgstr "ms (altyazı daxil edəndə və ya böləndə aralarında)"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:195
+msgid "Gap Between Subtitles"
+msgstr "Altyazılar arasındakı boşluq"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:203
+msgid "Subtr_act"
+msgstr "Ç_ıx"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:215
+msgid "ms when setting subtitle start/end while playing the video"
+msgstr "ms (video oxudularkən altyazının başlanğıcı/sonu təyin ediləndə)"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:216
+msgid "Reaction Delay"
+msgstr "Reaksiya gecikməsi"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:222 src/GnomeSubtitles/Dialog/PreferencesDialog.cs:257
+msgid "Remember the last used encoding"
+msgstr "Son istifadə olunan kodlaşdırmanı yadda saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:257
+msgid "Keep the encoding used on file open"
+msgstr "Fayl açılanda istifadə olunan kodlaşdırmanı saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:276
+msgid "Keep the format used on file open"
+msgstr "Fayl açılanda istifadə olunan formatı saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:276
+msgid "Remember the last used format"
+msgstr "Son istifadə olunan formatı yadda saxla"
+
+#: src/GnomeSubtitles/Dialog/PreferencesDialog.cs:292
+msgid "Remember the last used type"
+msgstr "Son istifadə olunan növü yadda saxla"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:104
+msgid "Replace"
+msgstr "Əvəz et"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:104
+msgid "Find"
+msgstr "Tap"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:130
+msgid "F_ind"
+msgstr "_Tap"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:139
+msgid "Replace _with"
+msgstr "_Bununla əvəz et"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:148
+msgid "_Match case"
+msgstr "_Registri nəzərə al"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:152
+msgid "Search _backwards"
+msgstr "_Geriyə axtar"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:156
+msgid "Regular _expression"
+msgstr "_Müntəzəm ifadə"
+
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:160
+msgid "Wra_p around"
+msgstr "Ə_vvəldən davam et"
+
+#. Action area
+#: src/GnomeSubtitles/Dialog/SearchDialog.cs:169
+msgid "Replace _All"
+msgstr "_Hamısını əvəz et"
+
+#: src/GnomeSubtitles/Dialog/SetLanguagesDialog.cs:40
+msgid "Set Languages"
+msgstr "Dilləri təyin et"
+
+#. Left part: Text Language
+#: src/GnomeSubtitles/Dialog/SetLanguagesDialog.cs:55
+msgid "Text Language"
+msgstr "Mətnin dili"
+
+#. Right part: Translation Language
+#: src/GnomeSubtitles/Dialog/SetLanguagesDialog.cs:67
+msgid "Translation Language"
+msgstr "Tərcümənin dili"
+
+#: src/GnomeSubtitles/Dialog/SetLanguagesDialog.cs:84
+#, csharp-format
+msgid "Use your distro's package manager to install additional languages (tip: search for 'spell'). Supported language packs: {0}."
+msgstr "Əlavə dillər quraşdırmaq üçün distributivinizin paket menecerindən istifadə edin (məsləhət: “spell” axtarın). Dəstəklənən dil paketləri: {0}."
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:81
+msgid "Adjust Timings Between 2 Points"
+msgstr "Vaxtları 2 nöqtə arasında tənzimlə"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:82 src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:72
+msgid "_Apply"
+msgstr "_Tətbiq et"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:98 src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:124
+msgid "Subtitle No.:"
+msgstr "Altyazı №:"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:106 src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:132
+msgid "New Start:"
+msgstr "Yeni başlanğıc:"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:114
+msgid "First Point"
+msgstr "Birinci nöqtə"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:139
+msgid "Second Point"
+msgstr "İkinci nöqtə"
+
+#: src/GnomeSubtitles/Dialog/TimingsAdjustDialog.cs:162 src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:112 src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:123
+msgid "Apply To"
+msgstr "Buna tətbiq et"
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:67
+msgid "Shift Timings"
+msgstr "Vaxtları sürüşdür"
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:68
+msgid "Apply"
+msgstr "Tətbiq et"
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:82
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:84
+msgid "Set From Video"
+msgstr "Videodan təyin et"
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:85
+msgid "Sets the shift amount in order for the selected subtitles to start at the current video position."
+msgstr "Seçilmiş altyazıların videonun cari mövqeyində başlaması üçün sürüşdürmə miqdarını təyin edir."
+
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:94
+msgid "Amount"
+msgstr "Miqdar"
+
+#. Tips label
+#: src/GnomeSubtitles/Dialog/TimingsShiftDialog.cs:118
+msgid "Tip: alternatively use Shift + Numpad Plus/Minus to shift timings directly from the main window."
+msgstr "Məsləhət: vaxtları birbaşa əsas pəncərədən sürüşdürmək üçün Shift + rəqəm klaviaturasında Üstəgəl/Çıxma istifadə edin."
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:71
+msgid "Synchronize Timings"
+msgstr "Vaxtları eyniləşdir"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:109
+msgid "Sync Points"
+msgstr "Eyniləşdirmə nöqtələri"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:119
+msgid "Subtitles between sync points"
+msgstr "Eyniləşdirmə nöqtələri arasındakı altyazılar"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:136
+msgid "Info"
+msgstr "Məlumat"
+
+#. Number column
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:147
+msgid "Subtitle No."
+msgstr "Altyazı №"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:151 src/GnomeSubtitles/Ui/View/SubtitleView.cs:257
+msgid "Start"
+msgstr "Başlat"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:152
+msgid "New Start"
+msgstr "Yeni başlanğıc"
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:170
+msgid "Add sync points by selecting subtitles and adjusting the video to their correct position. At least 2 points are needed."
+msgstr "Altyazıları seçib videonu düzgün mövqeyinə gətirərək eyniləşdirmə nöqtələri əlavə edin. Ən azı 2 nöqtə lazımdır."
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:173
+msgid "Add 1 more sync point to start synchronizing. Adding more points will improve accuracy."
+msgstr "Eyniləşdirməyə başlamaq üçün daha 1 nöqtə əlavə edin. Daha çox nöqtə dəqiqliyi artıracaq."
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:176
+msgid "Synchronization is ready. All subtitles will be synchronized."
+msgstr "Eyniləşdirmə hazırdır. Bütün altyazılar eyniləşdiriləcək."
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:186
+#, csharp-format
+msgid "Synchronization is ready. The following subtitles will not be synchronized: {0}."
+msgstr "Eyniləşdirmə hazırdır. Bu altyazılar eyniləşdirilməyəcək: {0}."
+
+#: src/GnomeSubtitles/Dialog/TimingsSynchronizeDialog.cs:189
+#, csharp-format
+msgid "Synchronization is ready. The following subtitles will not be synchronized: {0} and {1}."
+msgstr "Eyniləşdirmə hazırdır. Bu altyazılar eyniləşdirilməyəcək: {0} və {1}."
+
+#: src/GnomeSubtitles/Dialog/VideoOpenDialog.cs:54
+msgid "Open Video"
+msgstr "Video aç"
+
+#: src/GnomeSubtitles/Dialog/VideoOpenDialog.cs:74
+msgid "All Media Files"
+msgstr "Bütün media faylları"
+
+#: src/GnomeSubtitles/Dialog/VideoOpenDialog.cs:85
+msgid "Video Files"
+msgstr "Video faylları"
+
+#: src/GnomeSubtitles/Dialog/VideoOpenDialog.cs:93
+msgid "Audio Files"
+msgstr "Səs faylları"
+
+#: src/GnomeSubtitles/Dialog/VideoSeekToDialog.cs:57
+msgid "Seek Video To"
+msgstr "Videonu buraya keçir"
+
+#: src/GnomeSubtitles/Dialog/VideoSeekToDialog.cs:58
+msgid "_Seek"
+msgstr "_Keç"
+
+#: src/GnomeSubtitles/Dialog/VideoSeekToDialog.cs:66
+msgid "Seek _video to:"
+msgstr "_Videonu buraya keçir:"
+
+#: src/GnomeSubtitles/Ui/Component/EncodingComboBox.cs:175
+msgid "Add or Remove…"
+msgstr "Əlavə et və ya sil…"
+
+#: src/GnomeSubtitles/Ui/Component/EncodingComboBox.cs:183
+msgid "Automatically Detected"
+msgstr "Avtomatik aşkarlanıb"
+
+#: src/GnomeSubtitles/Ui/Component/NewlineTypeComboBox.cs:106
+msgid "System Default"
+msgstr "Sistemin standartı"
+
+#. To translators: OVR and INS correspond to the Overwrite and Insert text editing modes.
+#: src/GnomeSubtitles/Ui/Status.cs:43
+msgid "OVR"
+msgstr "ÜZƏ"
+
+#: src/GnomeSubtitles/Ui/Status.cs:43
+msgid "INS"
+msgstr "ARA"
+
+#. To translators: Trans corresponds to Translation (used here to denote whether text or translation is being edited).
+#: src/GnomeSubtitles/Ui/Status.cs:58 src/GnomeSubtitles/Ui/View/SubtitleView.cs:265
+msgid "Text"
+msgstr "Mətn"
+
+#: src/GnomeSubtitles/Ui/Status.cs:58
+msgid "Trans"
+msgstr "Tərc"
+
+#. To translators: Ln corresponds to Line
+#: src/GnomeSubtitles/Ui/Status.cs:60
+msgid "Ln"
+msgstr "Sət"
+
+#. To translators: Col corresponds to Column
+#: src/GnomeSubtitles/Ui/Status.cs:62
+msgid "Col"
+msgstr "Süt"
+
+#: src/GnomeSubtitles/Ui/VideoPreview/Video.cs:53
+msgid "Media Player Error"
+msgstr "Media pleyer xətası"
+
+#: src/GnomeSubtitles/Ui/VideoPreview/Video.cs:54
+#, csharp-format
+msgid "An unexpected error has occurred: '{0}'. See the log for additional information."
+msgstr "Gözlənilməz xəta baş verdi: “{0}”. Əlavə məlumat üçün jurnala baxın."
+
+#: src/GnomeSubtitles/Ui/VideoPreview/VideoPosition.cs:193
+msgid "Frame"
+msgstr "Kadr"
+
+#. Number column
+#: src/GnomeSubtitles/Ui/View/SubtitleView.cs:253
+msgid "No."
+msgstr "№"
+
+#: src/GnomeSubtitles/Ui/View/SubtitleView.cs:258
+msgid "End"
+msgstr "Son"
+
+#: src/GnomeSubtitles/Ui/View/SubtitleView.cs:270
+msgid "Translation"
+msgstr "Tərcümə"
